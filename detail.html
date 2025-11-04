@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .details-card-img {
+    margin-top: 20px;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+
+</style>
+</head>
+<body style="background-color: #85a084;">
+  
+  <div id="header"></div>
+<div class="container py-5">
+  <div class="row g-4 align-items-center">
+
+    <!-- LEFT IMAGE -->
+    <div class="col-md-5">
+      <img id="course-img" class="details-card-img" class="img-fluid rounded shadow">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="col-md-7">
+      <h2 id="course-title" class="fw-bold text-dark"></h2>
+      <p id="course-desc" class="text-muted"></p>
+
+      <h5 class="fw-bold mt-4">Course Specifications</h5>
+      <ul id="course-specs" class="list-group list-group-flush"></ul>
+    </div>
+
+  </div>
+</div>
+
+
+<div id="footer"></div>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/details.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/header.js"></script>
+</body>
+</html>
