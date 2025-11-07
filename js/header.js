@@ -41,8 +41,8 @@ document.getElementById('header').innerHTML +=
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
 
           <li class="nav-item d-flex ms-lg-3">
-            <a href="#" class="btn btn-outline-light btn-sm me-2">Login</a>
-            <a href="#" class="btn btn-warning btn-sm">Signup</a>
+            <a href="login.html" class="btn btn-outline-light btn-sm me-2">Login</a>
+            <a href="signup.html" class="btn btn-warning btn-sm">Signup</a>
           </li>
         </ul>
       </div>

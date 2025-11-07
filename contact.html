@@ -3,86 +3,167 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>contact</title>
+  <title>Excellent Coaching Center</title>
   <!-- Bootstrap CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-<link rel="stylesheet" href="css/style.css">
- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">`
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Leaflet CSS for map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    .carousel-img {
+      height: 500px;
+      object-fit: cover;
+    }
+    
+    .faculty-card:hover .overlay {
+      opacity: 1 !important;
+    }
+    
+    /* Contact page styles */
+    .contact-section {
+      margin-top: 120px;
+      margin-bottom: 80px;
+    }
+    .contact-form {
+      background-color: #f8f9fa;
+      border-radius: 10px;
+      padding: 40px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+    #map {
+      width: 100%;
+      height: 450px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+  </style>
 </head>
 <body>
-<div id="header"></div>
+  <div id="header"></div>
+
+ 
 
 
 
-<section class="py-5">
-  <div class="container">
+  
 
-   <!-- contact us Heading -->
-<div class="container text-center" style="margin-top:130px;">
-  <h2 class="fw-bold text-dark text-uppercase">Contact Us</h2>
-  <!-- <hr class="mx-auto" style="width:120px; border:2px solid #000000;"> -->
-  <p class="text-dark">Get in touch with Excellent Coaching Center.</p>
-</div>
-    <div class="row g-4 align-items-stretch">
 
-      <!-- Left: Contact Form -->
-      <div class="col-12 col-lg-6 d-flex">
-        <div class="border rounded p-4 shadow-sm bg-white w-100 h-100">
-          <h5 class="mb-3 fw-bold">Send a Message</h5>
 
-          <form>
-            <div class="mb-3">
-              <label class="form-label">Full Name</label>
-              <input type="text" class="form-control" placeholder="Enter your name">
-            </div>
 
-            <div class="mb-3">
-              <label class="form-label">Email Address</label>
-              <input type="email" class="form-control" placeholder="example@mail.com">
-            </div>
 
-            <div class="mb-3">
-              <label class="form-label">Phone Number</label>
-              <input type="tel" class="form-control" placeholder="+92 3xx xxxxxxx">
-            </div>
 
-            <div class="mb-3">
-              <label class="form-label">Message</label>
-              <textarea class="form-control" rows="6" placeholder="Write your message here"></textarea>
-            </div>
+      
 
-            <button type="submit" class="btn btn-warning w-100 fw-bold">Send Message</button>
-          </form>
+    
+  <!-- Contact Section -->
+  <section class="contact-section py-5" style="background-color: #8ba68b;">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-dark text-uppercase">Contact Us</h2>
+        <p class="text-dark">We'd love to hear from you! Fill out the form below to get in touch.</p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="contact-form">
+            <h4 class="fw-bold text-center mb-4 text-uppercase">Send Message</h4>
+            <form id="messageForm">
+              <div class="mb-3">
+                <label for="contact-name" class="form-label fw-semibold">Your Name</label>
+                <input pattern="[a-zA-Z\s]{3,25}" type="text" class="form-control" id="contact-name" placeholder="Enter your name" required>
+              </div>
+              <div class="mb-3">
+                <label for="contact-email" class="form-label fw-semibold">Your Email</label>
+                <input type="email" class="form-control" id="contact-email" placeholder="Enter your email" required>
+              </div>
+              <div class="mb-3">
+                <label for="contact-message" class="form-label fw-semibold">Your Message</label>
+                <textarea class="form-control" id="contact-message" rows="5" placeholder="Write your message" required></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-warning px-5 py-2 fw-bold text-dark">Submit</button>
+              </div>
+            </form>
+          </div>
         </div>
       </div>
 
-      <!-- Right: Google Map -->
-      <div class="col-12 col-lg-6 d-flex">
-        <div class="border rounded overflow-hidden shadow-sm w-100 h-100">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=YOUR_MAP_LOCATION_HERE"
-            width="100%"
-            height="100%"
-            style="border:0;"
-            loading="lazy"
-            allowfullscreen>
-          </iframe>
+      <!-- Map Section -->
+      <div class="row mt-5">
+        <div class="col-lg-12">
+          <div id="map"></div>
+          <div class="text-center mt-3">
+            <p id="location-status" class="mt-2 fw-bold text-dark"></p>
+          </div>
         </div>
       </div>
-
     </div>
+  </section>
 
-  </div>
-</section>
+  <div id="footer"></div>
 
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Leaflet JS for map -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  
+  <script>
+    // Initialize map after the DOM is loaded
+    document.addEventListener('DOMContentLoaded', function() {
+      // Default coaching location (Karachi)
+      const coachingLocation = [24.9065, 67.1608]; 
 
-<div id="footer"></div>
+      // Initialize map
+      const map = L.map("map").setView(coachingLocation, 13);
 
-<!-- Bootstrap JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/header.js"></script>
-<script src="js/footer.js"></script>
+      // Add OpenStreetMap layer
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/">OpenStreetMap</a> contributors',
+      }).addTo(map);
+
+      // Coaching center marker
+      const coachingMarker = L.marker(coachingLocation)
+        .addTo(map)
+        .bindPopup("<b>Excellent Coaching</b><br>Aptech Metro Stargate, Karachi.")
+        .openPopup();
+
+      const statusText = document.getElementById("location-status");
+
+      // Try to get user location
+      if (navigator.geolocation) {
+        statusText.textContent = "Detecting your location...";
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            const userLatLng = [pos.coords.latitude, pos.coords.longitude];
+
+            // Add user marker
+            const userMarker = L.marker(userLatLng)
+              .addTo(map)
+              .bindPopup("<b>Your Location</b>")
+              .openPopup();
+
+            // Fit map to show both locations
+            const group = new L.featureGroup([coachingMarker, userMarker]);
+            map.fitBounds(group.getBounds().pad(0.2));
+
+            statusText.textContent = "Location found and map centered!";
+          },
+          (err) => {
+            console.warn(err);
+            statusText.textContent = "Location access denied. Showing Karachi center.";
+            map.setView(coachingLocation, 14);
+          }
+        );
+      } else {
+        statusText.textContent = "Geolocation not supported by your browser.";
+        map.setView(coachingLocation, 14);
+      }
+    });
+  </script>
 </body>
 </html>
-
-

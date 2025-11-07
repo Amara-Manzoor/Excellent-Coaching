@@ -231,113 +231,131 @@ courses[33] = {
   title: "ADCA (Advanced Diploma in Computer Applications)",
   img: "./assets/adca.webp",
   desc: "A comprehensive course covering computer fundamentals, MS Office, internet applications, Tally, and basic programming. Designed to build strong computer literacy and prepare students for careers in IT, office management, and digital operations.",
-  subject: "ADCA (Advanced Diploma in Computer Applications)"
+  subject: "ADCA (Advanced Diploma in Computer Applications)",
+  price: "PKR 25,000"
 };
 
 courses[34] = {
   title: "Digital Skills",
   img: "./assets/cou12.jpg",
   desc: "Enhance your computer proficiency with comprehensive training in MS Office, internet usage, and essential digital tools. This course builds practical skills for documentation, presentations, data management, and online communication — preparing you for modern workplace demands.",
-  subject: "Digital Skills"
+  subject: "Digital Skills",
+  price: "PKR 15,000"
 };
 
 courses[35] = {
   title: "ADFM (Applied Design for Formulation & Materials)",
   img: "./assets/adfm.webp",
   desc: "A specialized program focusing on material formulation, chemical design, and advanced laboratory techniques to develop innovative and sustainable solutions in modern chemistry.",
-  subject: "ADFM (Applied Design for Formulation & Materials)"
+  subject: "ADFM (Applied Design for Formulation & Materials)",
+  price: "PKR 35,000"
 };
 
 courses[36] = {
   title: "Entry Test Preparation",
   img: "./assets/cou15.webp",
   desc: "Comprehensive preparation for MDCAT and ECAT with subject-wise lectures, practice tests, and past paper discussions. This course focuses on concept clarity, time management, and problem-solving techniques to help students secure top scores in competitive entry exams.",
-  subject: "Entry Test Preparation"
+  subject: "Entry Test Preparation",
+  price: "PKR 20,000"
 };
 
 courses[37] = {
   title: "IELTS / TOEFL Preparation",
   img: "./assets/cou17.jpg",
   desc: "Enhance your English proficiency with expert-guided training for IELTS and TOEFL. This course focuses on all four modules — Listening, Reading, Writing, and Speaking — with personalized feedback, mock tests, and proven strategies to help you achieve your desired band score and study abroad confidently.",
-  subject: "IELTS / TOEFL Preparation"
+  subject: "IELTS / TOEFL Preparation",
+  price: "PKR 22,000"
 };
 
 courses[38] = {
   title: "Computer Science",
   img: "./assets/computer application.png",
   desc: "A foundational course in modern computing that covers programming languages, algorithms, and logical problem-solving. Students learn to design efficient code, understand computer systems, and develop analytical thinking skills essential for careers in software development and technology innovation.",
-  subject: "Computer Science"
+  subject: "Computer Science",
+  price: "PKR 30,000"
 };
 
 courses[39] = {
   title: "Weekly Test Series",
   img: "./assets/test series.webp",
   desc: "Evaluate your progress with regular weekly tests designed to strengthen concepts, improve accuracy, and build exam confidence. Each test provides detailed feedback and performance analysis to help students identify weak areas and enhance their overall preparation.",
-  subject: "Weekly Test Series"
+  subject: "Weekly Test Series",
+  price: "PKR 5,000"
 };
 
 courses[40] = {
   title: "Academic Counseling",
   img: "./assets/consoling.jpg",
   desc: "Personalized career and academic guidance to help students choose the right educational path. Our expert counselors provide support in subject selection, exam preparation planning, and future career decisions to ensure every student achieves their academic and professional goals with confidence.",
-  subject: "Academic Counseling"
+  subject: "Academic Counseling",
+  price: "PKR 8,000"
 };
 
 courses[41] = {
   title: "O / A Levels",
   img: "./assets/o level.jpeg",
   desc: "Comprehensive coaching for O and A Level students with a focus on concept-based learning, syllabus coverage, and exam strategies. Includes detailed topic discussions, practice sessions, and past paper analysis to help students achieve outstanding grades and academic excellence.",
-  subject: "O / A Levels"
+  subject: "O / A Levels",
+  price: "PKR 25,000"
 };
 
 courses[42] = {
   title: "Spoken English",
   img: "./assets/spoken.jpg",
   desc: "Improve your fluency, pronunciation, and communication skills through interactive speaking sessions and practical exercises. This course helps build vocabulary, grammar accuracy, and confidence for everyday conversations, interviews, and professional settings.",
-  subject: "Spoken English"
+  subject: "Spoken English",
+  price: "PKR 12,000"
 };
 
 courses[43] = {
   title: "Web Development",
   img: "./assets/WEB.jpeg",
   desc: "Learn to design and build modern, responsive websites using HTML, CSS, JavaScript, and Bootstrap. This course focuses on both front-end and back-end fundamentals, enabling students to create dynamic, interactive, and professional web applications from scratch.",
-  subject: "Web Development"
+  subject: "Web Development",
+  price: "PKR 28,000"
 };
 
 courses[44] = {
   title: "Accounting",
   img: "./assets/ACCOUNTIMG.png",
   desc: "Learn the fundamentals of financial accounting, bookkeeping, and business transactions. This course covers journal entries, ledgers, balance sheets, and profit & loss statements to build a strong foundation for academic success and professional growth in commerce fields.",
-  subject: "Accounting"
+  subject: "Accounting",
+  price: "PKR 18,000"
 };
 
 courses[45] = {
   title: "MDCAT Preparation",
   img: "./assets/md cat.jpg",
   desc: "Comprehensive preparation program for the Medical and Dental College Admission Test (MDCAT). Covers Biology, Chemistry, Physics, and English with concept-based lectures, practice MCQs, and full-length mock exams to help students achieve top merit and admission success.",
-  subject: "MDCAT Preparation"
+  subject: "MDCAT Preparation",
+  price: "PKR 22,000"
 };
 
 courses[46] = {
   title: "Graphic Designing",
   img: "./assets/graphic.jpg",
   desc: "Master the art of visual communication with hands-on training in Adobe Photoshop, Illustrator, and Canva. This course covers design principles, branding, digital illustration, and creative layouts to help you build professional portfolios and start a successful design career.",
-  subject: "Graphic Designing"
+  subject: "Graphic Designing",
+  price: "PKR 20,000"
 };
 
 courses[47] = {
   title: "Law",
   img: "./assets/law.avif",
   desc: "Gain an in-depth understanding of legal systems, rights, and judicial principles. This course covers constitutional, criminal, and civil law, helping students develop analytical thinking, case study skills, and a strong foundation for a career in the legal profession.",
-  subject: "Law"
+  subject: "Law",
+  price: "PKR 32,000"
 };
 
 courses[48] = {
   title: "Digital Marketing",
   img: "./assets/digital.webp",
   desc: "Learn SEO, social media strategy, and online advertising to promote brands effectively in the digital world.",
-  subject: "Digital Marketing"
+  subject: "Digital Marketing",
+  price: "PKR 25,000"
 };
+
+
 
 
 // ✅ Read ID from URL
